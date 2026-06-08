@@ -1,0 +1,49 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "settings"
+    label: "Website Settings"
+    files:
+      - name: "site"
+        label: "Homepage / About / Contact"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - {label: "Brand name", name: "brandName", widget: "string"}
+          - {label: "Small text above title", name: "eyebrow", widget: "string"}
+          - {label: "Main title", name: "heroTitle", widget: "text"}
+          - {label: "Hero description", name: "heroText", widget: "text"}
+          - {label: "About title", name: "aboutTitle", widget: "string"}
+          - {label: "About text", name: "aboutText", widget: "text"}
+          - {label: "Contact title", name: "contactTitle", widget: "string"}
+          - {label: "Contact text", name: "contactText", widget: "text"}
+          - {label: "Email", name: "email", widget: "string", required: false}
+          - {label: "Instagram link", name: "instagram", widget: "string", required: false}
+          - {label: "TikTok link", name: "tiktok", widget: "string", required: false}
+          - {label: "Footer text", name: "footerText", widget: "string"}
+      - name: "galleries"
+        label: "Photography Galleries"
+        file: "content/galleries.json"
+        format: "json"
+        fields:
+          - label: "Galleries"
+            name: "galleries"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - {label: "Gallery title", name: "title", widget: "string"}
+              - {label: "Gallery description", name: "description", widget: "text", required: false}
+              - label: "Photos"
+                name: "photos"
+                widget: "list"
+                summary: "{{fields.caption}}"
+                fields:
+                  - {label: "Photo", name: "image", widget: "image"}
+                  - {label: "Caption", name: "caption", widget: "string", required: false}

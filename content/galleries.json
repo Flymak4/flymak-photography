@@ -1,0 +1,20 @@
+{
+  "galleries": [
+    {
+      "title": "Street",
+      "description": "Cinematic city moments and moody details.",
+      "photos": [
+        { "image": "/assets/uploads/photo-placeholder-1.svg", "caption": "Night street detail" },
+        { "image": "/assets/uploads/photo-placeholder-2.svg", "caption": "Soft light portrait frame" },
+        { "image": "/assets/uploads/photo-placeholder-3.svg", "caption": "Urban texture study" }
+      ]
+    },
+    {
+      "title": "Cars",
+      "description": "Clean automotive photos with dark cinematic tones.",
+      "photos": [
+        { "image": "/assets/uploads/photo-placeholder-4.svg", "caption": "Car detail shot" }
+      ]
+    }
+  ]
+}

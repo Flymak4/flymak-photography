@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flymak Photography</title>
+  <meta name="description" content="A moody cinematic photography portfolio." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <a class="brand" href="#top" id="brandName">Flymak</a>
+      <div>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="admin-link" href="/admin/">Admin</a>
+      </div>
+    </nav>
+    <section id="top" class="hero-content">
+      <p class="eyebrow" id="eyebrow">Photography portfolio</p>
+      <h1 id="heroTitle">Moody, cinematic photography with a clean portfolio feel.</h1>
+      <p id="heroText">Show your best photos, create galleries, and update everything through the admin panel.</p>
+      <a class="button" href="#work">View galleries</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="work" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Galleries</h2>
+      </div>
+      <div id="galleryTabs" class="tabs"></div>
+      <div id="galleryGrid" class="grid"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2 id="aboutTitle">Behind the lens</h2>
+      </div>
+      <p id="aboutText">Write about your photography style, what you shoot, and how people can book you.</p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contactTitle">Book a shoot or ask a question.</h2>
+      <p id="contactText">DM me or send an email for shoots, edits, collaborations, and prints.</p>
+      <div class="contact-links">
+        <a id="emailLink" href="mailto:hello@example.com">Email</a>
+        <a id="instagramLink" href="#">Instagram</a>
+        <a id="tiktokLink" href="#">TikTok</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="closeLightbox">×</button>
+    <img id="lightboxImage" alt="Expanded photo" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <footer>
+    <p id="footerText">© Flymak Photography</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
